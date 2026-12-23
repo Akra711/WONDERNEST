@@ -1,0 +1,6 @@
+من داخل مجلد المشروع نفّذ:
+flutter create --platforms=android .
+flutter pub get
+flutter build apk --release
+
+ثم ارفع مجلد المشروع كاملاً إلى GitHub لتشغيل البناء التلقائي.
